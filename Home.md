@@ -1,4 +1,3 @@
-Welcome to the MVCApplication wiki!
 ----------------------------------------------| Remaining Tasks |----------------------------------------------
 
 1) After successfull adding redirect to List for both Student and course.
